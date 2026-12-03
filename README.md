@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**Cloud & DevOps Engineer • Cloud Infrastructure • AI Systems • Security**
+**Data Engineering student • Cloud Infrastructure •DevOps •AI Systems **
 
 [![Portfolio](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ben-slimene-nour-el-houda)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ben-slimene-nour-el-houda)
@@ -12,7 +12,7 @@
 
 I build resilient cloud platforms, automated infrastructure, and applied AI systems. My interests combine **OpenStack and virtualization**, **networking and high availability**, **DevOps and infrastructure as code**, **security**, and **machine learning operations**.
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### ☁️ [Felcloud](https://github.com/ben-slimene-nour-el-houda/felcloud)
 
@@ -71,18 +71,10 @@ A Python-based AI support agent designed for the Felcloud ecosystem.
 | Security | Mutual TLS, SPIFFE, zero-trust networking |
 | Data & observability | PostgreSQL, SQLite, Redis, Kafka |
 
-## 📚 Learning & Engineering Focus
-
-- Designing resilient and observable cloud infrastructure
-- Automating deployment and operational workflows
-- Building practical security controls for distributed systems
-- Bridging infrastructure engineering with applied AI
-- Improving reproducibility across ML and cloud projects
-
 ## 🤝 Let's Connect
 
-- LinkedIn: [ben-slimene-nour-el-houda](https://linkedin.com/in/ben-slimene-nour-el-houda)
-- Email: [nour.elhouda.benslimene@gmail.com](mailto:nour.elhouda.benslimene@gmail.com)
+- LinkedIn: [ben-slimene-nour-el-houda](https://www.linkedin.com/in/ben-slimene-nour-el-houda/)
+- Email: [nour.elhouda.benslimene@gmail.com](mailto:benslimenenouralhouda@gmail.com)
 
 <div align="center">
 
