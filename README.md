@@ -1,55 +1,91 @@
-# Hi there, I'm Nour El Houda Ben Sliméne 👋
+# Hi, I'm Nour El Houda Ben Slimène 👋
 
 <div align="center">
 
-[![Cloud & DevOps](https://img.shields.io/badge/Focus-DevOps%20%7C%20Cloud%20%7C%20AI%20Infra-blueviolet?style=for-the-badge&logo=openstack)](https://github.com/ben-slimene-nour-el-houda)
-[![OpenStack](https://img.shields.io/badge/Platform-OpenStack-red?style=for-the-badge&logo=openstack)](https://www.openstack.org/)
-[![Go](https://img.shields.io/badge/Language-Go-00ADD8?style=for-the-badge&logo=go)](https://go.dev/)
-[![Python](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python)](https://www.python.org/)
+**Cloud & DevOps Engineer • Cloud Infrastructure • AI Systems • Security**
 
-**Cloud & DevOps Engineer | Autonomous Systems & AI Infrastructure Architect**
+[![Portfolio](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ben-slimene-nour-el-houda)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ben-slimene-nour-el-houda)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nour.elhouda.benslimene@gmail.com)
 
 </div>
 
----
+I build resilient cloud platforms, automated infrastructure, and applied AI systems. My interests combine **OpenStack and virtualization**, **networking and high availability**, **DevOps and infrastructure as code**, **security**, and **machine learning operations**.
 
-## 💡 About Me
+## 🚀 Featured Projects
 
-I am a passionate **DevOps, Cloud, and Systems Infrastructure Enthusiast** who loves architecting high-availability cloud solutions, resilient networking layers, self-hosted AI automation, and real-time streaming data pipelines.
+### ☁️ [Felcloud](https://github.com/ben-slimene-nour-el-houda/felcloud)
 
-- 🌐 **Cloud & Virtualization:** Deep experience with OpenStack, multi-tenant network partitioning, VRRP failover clusters, and IPAM lifecycle management.
-- 🛠️ **DevOps & IaC:** Automation driven with Pulumi (Go), Ansible, Docker, Kubernetes, HAProxy, and CI/CD pipelines.
-- 🧠 **Self-Hosted AI & RAG Infrastructure:** Building enterprise AI support engines using LangGraph, Qdrant vector DB, LiteLLM proxy, Ollama clusters, and zero-trust RBAC toolsets.
-- ⚡ **Real-Time Data Pipelines:** Designing high-velocity streaming architectures with Apache Kafka (KRaft), Apache Spark 4.1, and Spark MLlib algorithms.
-- 🔒 **Security & Resilience:** Expert in HMAC-SHA256 request signatures, anti-replay protections, zero-downtime configuration reloads with auto-rollback, and short-lived JWT authentication.
+A resilient OpenStack cloud platform for multi-tenant IP routing and automated sandbox lifecycle management.
 
----
+- HAProxy and Keepalived gateways with VRRP failover
+- Concurrency-safe IP address management
+- Automated infrastructure and sandbox lifecycle
+- Pulumi/Go infrastructure automation and Ansible provisioning
+- Operator dashboard built with React and TypeScript
 
-## 🛠️ Tech Stack & Tooling
+**Stack:** OpenStack, TypeScript, Python, Go, Pulumi, Ansible, Docker, HAProxy, Keepalived, SQLite
 
-| Domain | Technologies & Frameworks |
+### 🧠 [Brain Tumour MLOps](https://github.com/ben-slimene-nour-el-houda/brain-tumor-mlops)
+
+A reproducible MLOps project for classifying meningioma, glioma, and pituitary tumours from MRI images.
+
+- Comparative CNN architecture study
+- PyTorch and scikit-learn workflows
+- Experiment tracking and model lifecycle tooling
+- Gradio/FastAPI deployment interfaces
+- Docker, DVC, MLflow, Optuna, and GitHub Actions
+
+**Stack:** Python, Jupyter Notebook, PyTorch, OpenCV, FastAPI, Gradio, MLflow, DVC, Docker
+
+### 🔐 [Zero-Trust Cloud](https://github.com/ben-slimene-nour-el-houda/zerotrust-cloud)
+
+A mini-cloud demonstration environment for a bank, designed around default-deny networking and short-lived workload identities.
+
+- Mutual TLS across services
+- SPIFFE-based, short-lived identities
+- Fail-closed certificate revocation
+- Terraform and Ansible infrastructure automation
+- Network isolation with nftables and WireGuard
+
+**Stack:** Python, Terraform, Ansible, PostgreSQL, mTLS, SPIFFE, nftables, WireGuard
+
+### 🤖 [Felcloud AI Support Agent](https://github.com/ben-slimene-nour-el-houda/felcloud-ai-support-agent)
+
+A Python-based AI support agent designed for the Felcloud ecosystem.
+
+**Stack:** Python
+
+> **Note:** The Brain Tumour MLOps and Zero-Trust Cloud repositories are public forks. The Felcloud project and its longer-named gateway repository represent related cloud-networking work.
+
+## 🧰 Core Technologies
+
+| Area | Technologies |
 | :--- | :--- |
-| **Cloud & Platforms** | ![OpenStack](https://img.shields.io/badge/OpenStack-ED1941?style=flat-square&logo=openstack&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
-| **IaC & Automation** | ![Pulumi](https://img.shields.io/badge/Pulumi_Go-8A2BE2?style=flat-square&logo=pulumi&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
-| **Networking & High Availability** | ![HAProxy](https://img.shields.io/badge/HAProxy-000000?style=flat-square&logo=haproxy&logoColor=white) ![Keepalived/VRRP](https://img.shields.io/badge/VRRP-Keepalived-00599C?style=flat-square) ![Data Plane API](https://img.shields.io/badge/Data_Plane_API-5555-blue?style=flat-square) |
-| **AI, RAG & LLM Orchestration** | ![LangGraph](https://img.shields.io/badge/LangGraph-FF6F61?style=flat-square&logo=langchain&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-DC2626?style=flat-square&logo=qdrant&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![LiteLLM](https://img.shields.io/badge/LiteLLM-Proxy-4B5563?style=flat-square) |
-| **Streaming & Data Intelligence** | ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-MLlib-3776AB?style=flat-square) |
-| **Languages** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python_3.12-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Databases & Cache** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+| Cloud & virtualization | OpenStack, Docker, Kubernetes, Terraform, Pulumi |
+| Networking & availability | HAProxy, Keepalived, VRRP, nftables, WireGuard |
+| Automation | Ansible, Bash, GitHub Actions |
+| Languages | Python, TypeScript, Go, JavaScript |
+| Applications & APIs | React, FastAPI, REST APIs |
+| AI & MLOps | PyTorch, scikit-learn, MLflow, DVC, Optuna, Gradio |
+| Security | Mutual TLS, SPIFFE, zero-trust networking |
+| Data & observability | PostgreSQL, SQLite, Redis, Kafka |
 
+## 📚 Learning & Engineering Focus
 
+- Designing resilient and observable cloud infrastructure
+- Automating deployment and operational workflows
+- Building practical security controls for distributed systems
+- Bridging infrastructure engineering with applied AI
+- Improving reproducibility across ML and cloud projects
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
+
+- LinkedIn: [ben-slimene-nour-el-houda](https://linkedin.com/in/ben-slimene-nour-el-houda)
+- Email: [nour.elhouda.benslimene@gmail.com](mailto:nour.elhouda.benslimene@gmail.com)
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ben-slimene-nour-el-houda)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nour.elhouda.benslimene@gmail.com)
+<sub>Automating resilient infrastructure and building practical intelligent systems.</sub>
 
-</div>
-
----
-
-<div align="center">
-  <sub><i>"Automating resilient infrastructure & building intelligent systems from the ground up."</i></sub>
 </div>
