@@ -2,11 +2,10 @@
 
 <div align="center">
 
-**Data Engineering student • Cloud Infrastructure •DevOps •AI Systems **
+**Data Engineering student • Cloud Infrastructure • DevOps • AI Systems**
 
-[![Portfolio](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ben-slimene-nour-el-houda)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ben-slimene-nour-el-houda)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nour.elhouda.benslimene@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ben-slimene-nour-el-houda/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:benslimenenouralhouda@gmail.com)
 
 </div>
 
@@ -56,7 +55,7 @@ A Python-based AI support agent designed for the Felcloud ecosystem.
 
 **Stack:** Python
 
-> **Note:** The Brain Tumour MLOps and Zero-Trust Cloud repositories are public forks. The Felcloud project and its longer-named gateway repository represent related cloud-networking work.
+> **Note:** The Brain Tumour MLOps and Zero-Trust Cloud repositories are public forks. The Felcloud project is related cloud-networking work built on the Resilient IP Gateway repository.
 
 ## 🧰 Core Technologies
 
@@ -74,7 +73,7 @@ A Python-based AI support agent designed for the Felcloud ecosystem.
 ## 🤝 Let's Connect
 
 - LinkedIn: [ben-slimene-nour-el-houda](https://www.linkedin.com/in/ben-slimene-nour-el-houda/)
-- Email: [nour.elhouda.benslimene@gmail.com](mailto:benslimenenouralhouda@gmail.com)
+- Email: [benslimenenouralhouda@gmail.com](mailto:benslimenenouralhouda@gmail.com)
 
 <div align="center">
 
