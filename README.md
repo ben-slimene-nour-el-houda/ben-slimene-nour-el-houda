@@ -55,8 +55,6 @@ A Python-based AI support agent designed for the Felcloud ecosystem.
 
 **Stack:** Python
 
-> **Note:** The Brain Tumour MLOps and Zero-Trust Cloud repositories are public forks. The Felcloud project is related cloud-networking work built on the Resilient IP Gateway repository.
-
 ## 🧰 Core Technologies
 
 | Area | Technologies |
