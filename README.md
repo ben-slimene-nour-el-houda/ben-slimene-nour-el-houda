@@ -259,6 +259,4 @@ flowchart LR
 
 <sub>Automating resilient infrastructure and building practical intelligent systems.</sub>
 
-<img src="assets/banner.svg" alt="Banner: Nour El Houda Ben Slimène, Data Engineering, Cloud, DevOps" width="100%">
-
 </div>
