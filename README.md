@@ -259,9 +259,6 @@ flowchart LR
 
 <sub>Automating resilient infrastructure and building practical intelligent systems.</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,100:2563EB&height=110&section=footer">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EFF6FF,100:93C5FD&height=110&section=footer" alt="Decorative footer wave">
-</picture>
+<img src="assets/banner.svg" alt="Banner: Nour El Houda Ben Slimène, Data Engineering, Cloud, DevOps" width="100%">
 
 </div>
