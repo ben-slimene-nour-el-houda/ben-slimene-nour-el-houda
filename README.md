@@ -170,76 +170,65 @@ flowchart LR
 <div align="right"><sub><a href="#top">⬆ Back to top</a></sub></div>
 
 <a id="stack"></a>
+<a id="stack"></a>
 ## 🧰 Stack
+
+<sub>The tools I use to design, automate, secure, and ship.</sub>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### ☁️ Cloud & IaC
-<sub>Platforms and infrastructure as code</sub><br><br>
-<img src="https://img.shields.io/badge/OpenStack-ED1944?style=for-the-badge&logo=openstack&logoColor=white" alt="OpenStack"> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"> <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"> <img src="https://img.shields.io/badge/Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white" alt="Pulumi">
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Networking & HA
-<sub>Load balancing, failover, and isolation</sub><br><br>
-<img src="https://img.shields.io/badge/HAProxy-106DA9?style=for-the-badge" alt="HAProxy"> <img src="https://img.shields.io/badge/Keepalived-2563EB?style=for-the-badge" alt="Keepalived"> <img src="https://img.shields.io/badge/VRRP-0EA5E9?style=for-the-badge" alt="VRRP"> <img src="https://img.shields.io/badge/nftables-2563EB?style=for-the-badge&logo=linux&logoColor=white" alt="nftables"> <img src="https://img.shields.io/badge/WireGuard-C0392B?style=for-the-badge&logo=wireguard&logoColor=white" alt="WireGuard">
-
+<td width="26%" valign="middle"><b>☁️ Cloud & IaC</b><br><sub>Platforms as code</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/-OpenStack-1E3A8A?style=flat-square&logo=openstack&logoColor=22D3EE" alt="OpenStack"> <img src="https://img.shields.io/badge/-Docker-1E3A8A?style=flat-square&logo=docker&logoColor=22D3EE" alt="Docker"> <img src="https://img.shields.io/badge/-Kubernetes-1E3A8A?style=flat-square&logo=kubernetes&logoColor=22D3EE" alt="Kubernetes"> <img src="https://img.shields.io/badge/-Terraform-1E3A8A?style=flat-square&logo=terraform&logoColor=22D3EE" alt="Terraform"> <img src="https://img.shields.io/badge/-Pulumi-1E3A8A?style=flat-square&logo=pulumi&logoColor=22D3EE" alt="Pulumi">
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### ⚙️ Automation & CI/CD
-<sub>Provisioning and pipelines</sub><br><br>
-<img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible"> <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 Security
-<sub>Zero-trust and workload identity</sub><br><br>
-<img src="https://img.shields.io/badge/Mutual%20TLS-2563EB?style=for-the-badge" alt="Mutual TLS"> <img src="https://img.shields.io/badge/SPIFFE-0EA5E9?style=for-the-badge" alt="SPIFFE"> <img src="https://img.shields.io/badge/Zero%20Trust-3B82F6?style=for-the-badge" alt="Zero Trust">
-
+<td valign="middle"><b>🌐 Networking & HA</b><br><sub>Failover and isolation</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/-HAProxy-1E3A8A?style=flat-square&logo=haproxy&logoColor=22D3EE" alt="HAProxy"> <img src="https://img.shields.io/badge/-Keepalived-1E3A8A?style=flat-square" alt="Keepalived"> <img src="https://img.shields.io/badge/-VRRP-1E3A8A?style=flat-square" alt="VRRP"> <img src="https://img.shields.io/badge/-nftables-1E3A8A?style=flat-square&logo=linux&logoColor=22D3EE" alt="nftables"> <img src="https://img.shields.io/badge/-WireGuard-1E3A8A?style=flat-square&logo=wireguard&logoColor=22D3EE" alt="WireGuard">
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🧠 AI & MLOps
-<sub>Models, tracking, and versioning</sub><br><br>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"> <img src="https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white" alt="DVC"> <img src="https://img.shields.io/badge/Optuna-2563EB?style=for-the-badge" alt="Optuna"> <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio">
-
-</td>
-<td width="50%" valign="top">
-
-### 💻 Languages
-<sub>Systems, web, and data</sub><br><br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-
+<td valign="middle"><b>⚙️ Automation & CI/CD</b><br><sub>Provisioning, pipelines</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/-Ansible-1E3A8A?style=flat-square&logo=ansible&logoColor=22D3EE" alt="Ansible"> <img src="https://img.shields.io/badge/-Bash-1E3A8A?style=flat-square&logo=gnubash&logoColor=22D3EE" alt="Bash"> <img src="https://img.shields.io/badge/-GitHub%20Actions-1E3A8A?style=flat-square&logo=githubactions&logoColor=22D3EE" alt="GitHub Actions">
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🧩 Apps & APIs
-<sub>Dashboards and services</sub><br><br>
-<img src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/REST%20APIs-0EA5E9?style=for-the-badge" alt="REST APIs">
-
+<td valign="middle"><b>🔐 Security</b><br><sub>Zero-trust identity</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/-Mutual%20TLS-1E3A8A?style=flat-square" alt="Mutual TLS"> <img src="https://img.shields.io/badge/-SPIFFE-1E3A8A?style=flat-square" alt="SPIFFE"> <img src="https://img.shields.io/badge/-Zero%20Trust-1E3A8A?style=flat-square" alt="Zero Trust">
 </td>
-<td width="50%" valign="top">
-
-### 🗄️ Data
-<sub>Relational, cache, and streaming</sub><br><br>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/SQLite-0F80CC?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"> <img src="https://img.shields.io/badge/Kafka-6B7280?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka">
-
+</tr>
+<tr>
+<td valign="middle"><b>🧠 AI & MLOps</b><br><sub>Models and lifecycle</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/-PyTorch-1E3A8A?style=flat-square&logo=pytorch&logoColor=22D3EE" alt="PyTorch"> <img src="https://img.shields.io/badge/-scikit--learn-1E3A8A?style=flat-square&logo=scikitlearn&logoColor=22D3EE" alt="scikit-learn"> <img src="https://img.shields.io/badge/-MLflow-1E3A8A?style=flat-square&logo=mlflow&logoColor=22D3EE" alt="MLflow"> <img src="https://img.shields.io/badge/-DVC-1E3A8A?style=flat-square&logo=dvc&logoColor=22D3EE" alt="DVC"> <img src="https://img.shields.io/badge/-Optuna-1E3A8A?style=flat-square" alt="Optuna"> <img src="https://img.shields.io/badge/-Gradio-1E3A8A?style=flat-square&logo=gradio&logoColor=22D3EE" alt="Gradio">
+</td>
+</tr>
+<tr>
+<td valign="middle"><b>💻 Languages</b><br><sub>Systems, web, data</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/-Python-1E3A8A?style=flat-square&logo=python&logoColor=22D3EE" alt="Python"> <img src="https://img.shields.io/badge/-Go-1E3A8A?style=flat-square&logo=go&logoColor=22D3EE" alt="Go"> <img src="https://img.shields.io/badge/-TypeScript-1E3A8A?style=flat-square&logo=typescript&logoColor=22D3EE" alt="TypeScript"> <img src="https://img.shields.io/badge/-JavaScript-1E3A8A?style=flat-square&logo=javascript&logoColor=22D3EE" alt="JavaScript">
+</td>
+</tr>
+<tr>
+<td valign="middle"><b>🧩 Apps & APIs</b><br><sub>Dashboards, services</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/-React-1E3A8A?style=flat-square&logo=react&logoColor=22D3EE" alt="React"> <img src="https://img.shields.io/badge/-FastAPI-1E3A8A?style=flat-square&logo=fastapi&logoColor=22D3EE" alt="FastAPI"> <img src="https://img.shields.io/badge/-REST%20APIs-1E3A8A?style=flat-square" alt="REST APIs">
+</td>
+</tr>
+<tr>
+<td valign="middle"><b>🗄️ Data</b><br><sub>Relational, cache, streaming</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/-PostgreSQL-1E3A8A?style=flat-square&logo=postgresql&logoColor=22D3EE" alt="PostgreSQL"> <img src="https://img.shields.io/badge/-SQLite-1E3A8A?style=flat-square&logo=sqlite&logoColor=22D3EE" alt="SQLite"> <img src="https://img.shields.io/badge/-Redis-1E3A8A?style=flat-square&logo=redis&logoColor=22D3EE" alt="Redis"> <img src="https://img.shields.io/badge/-Kafka-1E3A8A?style=flat-square&logo=apachekafka&logoColor=22D3EE" alt="Kafka">
 </td>
 </tr>
 </table>
 
 <div align="right"><sub><a href="#top">⬆ Back to top</a></sub></div>
+
+
 
 <a id="activity"></a>
 ## 📊 Activity
