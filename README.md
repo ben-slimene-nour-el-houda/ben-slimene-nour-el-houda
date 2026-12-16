@@ -1,10 +1,7 @@
 <a id="top"></a>
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,100:2563EB&height=210&section=header&text=Nour%20El%20Houda%20Ben%20Slim%C3%A8ne&fontSize=34&fontColor=F8FAFC&fontAlignY=38&desc=Data%20Engineering%20%C2%B7%20Cloud%20%C2%B7%20DevOps&descSize=18&descColor=22D3EE&descAlignY=58">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EFF6FF,100:93C5FD&height=210&section=header&text=Nour%20El%20Houda%20Ben%20Slim%C3%A8ne&fontSize=34&fontColor=1E3A8A&fontAlignY=38&desc=Data%20Engineering%20%C2%B7%20Cloud%20%C2%B7%20DevOps&descSize=18&descColor=2563EB&descAlignY=58" alt="Banner: Nour El Houda Ben Slimène, Data Engineering, Cloud, DevOps">
-</picture>
+<img src="assets/banner.svg" alt="Banner: Nour El Houda Ben Slimène, Data Engineering, Cloud, DevOps" width="100%">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=600&lines=Building+resilient+cloud+platforms;Automating+infrastructure+with+IaC;Zero-trust+security+%26+high+availability;Applied+AI+%2F+MLOps">
