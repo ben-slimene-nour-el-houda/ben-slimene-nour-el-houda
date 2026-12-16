@@ -2,8 +2,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,100:2563EB&height=210&section=header&text=Nour%20El%20Houda%20Ben%20Slim%C3%A8ne&fontSize=34&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Data%20Engineering%20%C2%B7%20Cloud%20%C2%B7%20DevOps&descSize=18&descColor=22D3EE&descAlignY=58">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EFF6FF,100:93C5FD&height=210&section=header&text=Nour%20El%20Houda%20Ben%20Slim%C3%A8ne&fontSize=34&fontColor=1E3A8A&animation=fadeIn&fontAlignY=38&desc=Data%20Engineering%20%C2%B7%20Cloud%20%C2%B7%20DevOps&descSize=18&descColor=2563EB&descAlignY=58" alt="Banner: Nour El Houda Ben Slimène, Data Engineering, Cloud, DevOps">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,100:2563EB&height=210&section=header&text=Nour%20El%20Houda%20Ben%20Slim%C3%A8ne&fontSize=34&fontColor=F8FAFC&fontAlignY=38&desc=Data%20Engineering%20%C2%B7%20Cloud%20%C2%B7%20DevOps&descSize=18&descColor=22D3EE&descAlignY=58">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EFF6FF,100:93C5FD&height=210&section=header&text=Nour%20El%20Houda%20Ben%20Slim%C3%A8ne&fontSize=34&fontColor=1E3A8A&fontAlignY=38&desc=Data%20Engineering%20%C2%B7%20Cloud%20%C2%B7%20DevOps&descSize=18&descColor=2563EB&descAlignY=58" alt="Banner: Nour El Houda Ben Slimène, Data Engineering, Cloud, DevOps">
 </picture>
 
 <picture>
@@ -13,7 +13,7 @@
 
 **Data Engineering student · Strong interest in Cloud & DevOps · Tunisia 🇹🇳**
 
-[![About](https://img.shields.io/badge/👤%20About-0B1020?style=for-the-badge)](#about) [![Projects](https://img.shields.io/badge/%20Projects-2563EB?style=for-the-badge)](#projects) [![Stack](https://img.shields.io/badge/🧰%20Stack-0B1020?style=for-the-badge)](#stack) [![Activity](https://img.shields.io/badge/📊%20Activity-2563EB?style=for-the-badge)](#activity) [![Contact](https://img.shields.io/badge/✉️%20Contact-0B1020?style=for-the-badge)](#contact)
+[![About](https://img.shields.io/badge/👤%20About-1E3A8A?style=for-the-badge)](#about) [![Projects](https://img.shields.io/badge/Projects-1E3A8A?style=for-the-badge)](#projects) [![Stack](https://img.shields.io/badge/🧰%20Stack-1E3A8A?style=for-the-badge)](#stack) [![Activity](https://img.shields.io/badge/📊%20Activity-1E3A8A?style=for-the-badge)](#activity) [![Contact](https://img.shields.io/badge/✉️%20Contact-1E3A8A?style=for-the-badge)](#contact)
 
 ![Profile views](https://komarev.com/ghpvc/?username=ben-slimene-nour-el-houda&label=Profile%20views&color=2563EB&style=flat-square)
 
@@ -31,7 +31,7 @@ open_to:  [Cloud internship, DevOps internship, AI internship]
 ```
 
 <a id="projects"></a>
-##  Projects
+## Projects
 
 > 💡 Click **🔍 Architecture** under a project to open its diagram.
 
@@ -92,7 +92,7 @@ flowchart LR
 ⏱️ SPIFFE short-lived identities<br>
 🚫 Fail-closed certificate revocation<br>
 🧱 nftables isolation + WireGuard<br><br>
-<img src="https://img.shields.io/badge/mTLS-2563EB?style=flat-square" alt="mTLS"> <img src="https://img.shields.io/badge/SPIFFE-0B1020?style=flat-square" alt="SPIFFE"> <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"> <img src="https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white" alt="WireGuard"><br>
+<img src="https://img.shields.io/badge/mTLS-2563EB?style=flat-square" alt="mTLS"> <img src="https://img.shields.io/badge/SPIFFE-1E3A8A?style=flat-square" alt="SPIFFE"> <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"> <img src="https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white" alt="WireGuard"><br>
 <a href="https://github.com/ben-slimene-nour-el-houda/zerotrust-cloud"><img src="https://img.shields.io/badge/View%20repository%20→-2563EB?style=for-the-badge" alt="View the Zero-Trust Cloud repository"></a>
 </td>
 </tr>
@@ -170,7 +170,6 @@ flowchart LR
 <div align="right"><sub><a href="#top">⬆ Back to top</a></sub></div>
 
 <a id="stack"></a>
-<a id="stack"></a>
 ## 🧰 Stack
 
 <sub>The tools I use to design, automate, secure, and ship.</sub>
@@ -228,8 +227,6 @@ flowchart LR
 
 <div align="right"><sub><a href="#top">⬆ Back to top</a></sub></div>
 
-
-
 <a id="activity"></a>
 ## 📊 Activity
 
@@ -261,7 +258,7 @@ flowchart LR
 
 **Looking for a cloud, DevOps, AI, or data intern? Let's talk.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ben-slimene-nour-el-houda/) [![Email](https://img.shields.io/badge/Email-Contact-0B1020?style=for-the-badge&logo=gmail&logoColor=white)](mailto:benslimenenouralhouda@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ben-slimene-nour-el-houda/) [![Email](https://img.shields.io/badge/Email-Contact-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:benslimenenouralhouda@gmail.com)
 
 <sub>Automating resilient infrastructure and building practical intelligent systems.</sub>
 
