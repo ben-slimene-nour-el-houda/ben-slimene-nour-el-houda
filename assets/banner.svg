@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Nour El Houda Ben Slimène, Data Engineering, Cloud, DevOps">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#1E3A8A"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .name { font: 700 40px 'Segoe UI', Arial, sans-serif; fill: #F8FAFC; }
+    .sub  { font: 600 20px 'Segoe UI', Arial, sans-serif; fill: #22D3EE; letter-spacing: 3px; }
+    .t    { font: 500 16px 'Courier New', monospace; fill: #BFDBFE; opacity: 0; animation: cyc 12s infinite; }
+    .t2 { animation-delay: 3s; } .t3 { animation-delay: 6s; } .t4 { animation-delay: 9s; }
+    .n    { fill: #22D3EE; animation: pulse 3s ease-in-out infinite; }
+    .n2 { animation-delay: 1s; } .n3 { animation-delay: 2s; }
+    @keyframes cyc { 0% {opacity:0} 5% {opacity:1} 22% {opacity:1} 27% {opacity:0} 100% {opacity:0} }
+    @keyframes pulse { 0%,100% {opacity:.15} 50% {opacity:.8} }
+  </style>
+  <rect width="1200" height="240" rx="16" fill="url(#bg)"/>
+  <g stroke="#22D3EE" stroke-opacity=".25" stroke-width="1.5" fill="none">
+    <path d="M60 60 L180 130 L110 200 M180 130 L300 90"/>
+    <path d="M1140 60 L1020 130 L1090 200 M1020 130 L900 90"/>
+  </g>
+  <circle class="n" cx="60" cy="60" r="5"/><circle class="n n2" cx="180" cy="130" r="5"/>
+  <circle class="n n3" cx="110" cy="200" r="5"/><circle class="n n2" cx="300" cy="90" r="4"/>
+  <circle class="n" cx="1140" cy="60" r="5"/><circle class="n n2" cx="1020" cy="130" r="5"/>
+  <circle class="n n3" cx="1090" cy="200" r="5"/><circle class="n n3" cx="900" cy="90" r="4"/>
+  <text class="name" x="600" y="92" text-anchor="middle">Nour El Houda Ben Slimène</text>
+  <text class="sub" x="600" y="132" text-anchor="middle">DATA ENGINEERING · CLOUD · DEVOPS</text>
+  <text class="t t1" x="600" y="182" text-anchor="middle">&gt; Building resilient cloud platforms</text>
+  <text class="t t2" x="600" y="182" text-anchor="middle">&gt; Automating infrastructure with IaC</text>
+  <text class="t t3" x="600" y="182" text-anchor="middle">&gt; Zero-trust security &amp; high availability</text>
+  <text class="t t4" x="600" y="182" text-anchor="middle">&gt; Applied AI / MLOps</text>
+</svg>
