@@ -1,129 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Nour El Houda Ben Slimène: Data Engineering, Cloud, DevOps. Open to internships.">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Nour El Houda Ben Slimène: Data Engineering, Cloud, DevOps">
   <title>Nour El Houda Ben Slimène · Data Engineering · Cloud · DevOps</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#050A16"/>
       <stop offset="0.55" stop-color="#0A1633"/>
-      <stop offset="1" stop-color="#12306F"/>
+      <stop offset="1" stop-color="#11306E"/>
     </linearGradient>
-    <radialGradient id="halo" cx="16%" cy="50%" r="34%">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/>
+    <radialGradient id="halo" cx="50%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.14"/>
       <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="halo2" cx="88%" cy="40%" r="32%">
-      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.30"/>
-      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="hex" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#67E8F9"/>
-      <stop offset="1" stop-color="#2563EB"/>
-    </linearGradient>
     <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="0.7" stop-color="#E0F2FE"/>
+      <stop offset="0.65" stop-color="#E0F2FE"/>
       <stop offset="1" stop-color="#67E8F9"/>
     </linearGradient>
-    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE"/>
-      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="fadeGrad" gradientUnits="userSpaceOnUse" x1="800" y1="0" x2="1000" y2="0">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="1"/>
-    </linearGradient>
-    <mask id="fade"><rect width="1200" height="300" fill="url(#fadeGrad)"/></mask>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#93C5FD" fill-opacity="0.10"/>
-    </pattern>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
+    <filter id="glow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="card"><rect width="1200" height="300" rx="18"/></clipPath>
+
+    <!-- wave tiles (top edge, drawn downward from y=0) -->
+    <path id="tA" d="M0 0V44Q150 4 300 44T600 44V0Z"/>
+    <path id="tB" d="M0 0V32Q100 8 200 32T400 32V0Z"/>
+    <path id="tC" d="M0 0V22Q75 6 150 22T300 22V0Z"/>
+    <path id="eA" d="M0 44Q150 4 300 44T600 44" fill="none"/>
   </defs>
 
   <g clip-path="url(#card)">
     <!-- background -->
     <rect width="1200" height="300" fill="url(#bg)"/>
-    <rect width="1200" height="300" fill="url(#dots)"/>
     <rect width="1200" height="300" fill="url(#halo)"/>
-    <rect width="1200" height="300" fill="url(#halo2)"/>
-    <rect width="1200" height="2" fill="url(#rule)" opacity="0.6"/>
 
-    <!-- EMBLEM -->
-    <g>
-      <circle cx="190" cy="150" r="104" fill="none" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="2 10">
-        <animateTransform attributeName="transform" type="rotate" from="0 190 150" to="360 190 150" dur="40s" repeatCount="indefinite"/>
-      </circle>
-      <polygon points="190,70 259,110 259,190 190,230 121,190 121,110" fill="none" stroke="url(#hex)" stroke-width="2.5" filter="url(#glow)"/>
-      <polygon points="190,88 244,119 244,181 190,212 136,181 136,119" fill="#22D3EE" fill-opacity="0.06" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1"/>
-      <g fill="#22D3EE" filter="url(#glow)">
-        <circle cx="190" cy="70" r="4"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/></circle>
-        <circle cx="259" cy="110" r="4"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" begin="0.5s" repeatCount="indefinite"/></circle>
-        <circle cx="259" cy="190" r="4"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" begin="1s" repeatCount="indefinite"/></circle>
-        <circle cx="190" cy="230" r="4"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" begin="1.5s" repeatCount="indefinite"/></circle>
-        <circle cx="121" cy="190" r="4"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" begin="2s" repeatCount="indefinite"/></circle>
-        <circle cx="121" cy="110" r="4"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" begin="2.5s" repeatCount="indefinite"/></circle>
+    <!-- TOP WAVES -->
+    <g fill="#22D3EE" fill-opacity="0.14">
+      <g>
+        <use href="#tC" xlink:href="#tC" x="0"/><use href="#tC" xlink:href="#tC" x="300"/><use href="#tC" xlink:href="#tC" x="600"/><use href="#tC" xlink:href="#tC" x="900"/>
+        <use href="#tC" xlink:href="#tC" x="1200"/><use href="#tC" xlink:href="#tC" x="1500"/><use href="#tC" xlink:href="#tC" x="1800"/><use href="#tC" xlink:href="#tC" x="2100"/>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="18s" repeatCount="indefinite"/>
       </g>
-      <text x="190" y="168" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="1" fill="url(#nameGrad)">NB</text>
+    </g>
+    <g fill="#3B82F6" fill-opacity="0.22">
+      <g>
+        <use href="#tB" xlink:href="#tB" x="0"/><use href="#tB" xlink:href="#tB" x="400"/><use href="#tB" xlink:href="#tB" x="800"/><use href="#tB" xlink:href="#tB" x="1200"/>
+        <use href="#tB" xlink:href="#tB" x="1600"/><use href="#tB" xlink:href="#tB" x="2000"/>
+        <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="26s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <g fill="#1E40AF" fill-opacity="0.55">
+      <g>
+        <use href="#tA" xlink:href="#tA" x="0"/><use href="#tA" xlink:href="#tA" x="600"/><use href="#tA" xlink:href="#tA" x="1200"/><use href="#tA" xlink:href="#tA" x="1800"/>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="34s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <g stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.8">
+      <g>
+        <use href="#eA" xlink:href="#eA" x="0"/><use href="#eA" xlink:href="#eA" x="600"/><use href="#eA" xlink:href="#eA" x="1200"/><use href="#eA" xlink:href="#eA" x="1800"/>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="34s" repeatCount="indefinite"/>
+      </g>
     </g>
 
-    <!-- OPEN TO INTERNSHIPS PILL -->
-    <rect x="340" y="60" width="246" height="28" rx="14" fill="#22D3EE" fill-opacity="0.08" stroke="#22D3EE" stroke-opacity="0.45"/>
-    <circle cx="358" cy="74" r="4.5" fill="#34D399">
-      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
-    </circle>
-    <text x="372" y="78.5" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#BAE6FD">OPEN TO INTERNSHIPS</text>
+    <!-- BOTTOM WAVES (mirrored) -->
+    <g transform="translate(0 300) scale(1 -1)">
+      <g fill="#22D3EE" fill-opacity="0.14">
+        <g>
+          <use href="#tC" xlink:href="#tC" x="0"/><use href="#tC" xlink:href="#tC" x="300"/><use href="#tC" xlink:href="#tC" x="600"/><use href="#tC" xlink:href="#tC" x="900"/>
+          <use href="#tC" xlink:href="#tC" x="1200"/><use href="#tC" xlink:href="#tC" x="1500"/><use href="#tC" xlink:href="#tC" x="1800"/><use href="#tC" xlink:href="#tC" x="2100"/>
+          <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="20s" repeatCount="indefinite"/>
+        </g>
+      </g>
+      <g fill="#3B82F6" fill-opacity="0.22">
+        <g>
+          <use href="#tB" xlink:href="#tB" x="0"/><use href="#tB" xlink:href="#tB" x="400"/><use href="#tB" xlink:href="#tB" x="800"/><use href="#tB" xlink:href="#tB" x="1200"/>
+          <use href="#tB" xlink:href="#tB" x="1600"/><use href="#tB" xlink:href="#tB" x="2000"/>
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="28s" repeatCount="indefinite"/>
+        </g>
+      </g>
+      <g fill="#1E40AF" fill-opacity="0.55">
+        <g>
+          <use href="#tA" xlink:href="#tA" x="0"/><use href="#tA" xlink:href="#tA" x="600"/><use href="#tA" xlink:href="#tA" x="1200"/><use href="#tA" xlink:href="#tA" x="1800"/>
+          <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="36s" repeatCount="indefinite"/>
+        </g>
+      </g>
+      <g stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.8">
+        <g>
+          <use href="#eA" xlink:href="#eA" x="0"/><use href="#eA" xlink:href="#eA" x="600"/><use href="#eA" xlink:href="#eA" x="1200"/><use href="#eA" xlink:href="#eA" x="1800"/>
+          <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="36s" repeatCount="indefinite"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- ICON TRIO -->
+    <g fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+      <!-- cloud -->
+      <path d="M530 96H548A7 7 0 0 0 549 82A10 10 0 0 0 530 80A8 8 0 0 0 530 96Z"/>
+      <!-- shield + check -->
+      <path d="M600 74L614 79V89C614 96 608 100 600 103C592 100 586 96 586 89V79Z"/>
+      <path d="M594 88L599 93L607 83"/>
+      <!-- network -->
+      <path d="M650 96L660 76L670 96ZM660 76V89M650 96L660 89L670 96"/>
+    </g>
+    <g fill="#22D3EE">
+      <circle cx="660" cy="76" r="3"/><circle cx="650" cy="96" r="3"/><circle cx="670" cy="96" r="3"/>
+      <circle cx="660" cy="89" r="2.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite"/></circle>
+    </g>
 
     <!-- NAME -->
-    <text x="340" y="132" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="300" letter-spacing="12" fill="#93C5FD">NOUR EL HOUDA</text>
-    <text x="338" y="186" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="2" fill="url(#nameGrad)">BEN SLIMÈNE</text>
+    <text x="600" y="148" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" fill="url(#nameGrad)" filter="url(#glow)">Nour El Houda Ben Slimène</text>
 
-    <!-- RULE with travelling light -->
-    <rect x="340" y="205" width="440" height="2" rx="1" fill="url(#rule)"/>
-    <circle cy="206" r="3" fill="#FFFFFF" filter="url(#glow)">
-      <animate attributeName="cx" values="340;780" dur="4.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="4.5s" repeatCount="indefinite"/>
-    </circle>
+    <!-- DOMAINS -->
+    <text x="600" y="184" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="6" fill="#22D3EE">DATA ENGINEERING  ·  CLOUD  ·  DEVOPS</text>
 
-    <!-- SUBTITLE + TAGLINE -->
-    <text x="340" y="236" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="5" fill="#22D3EE">DATA ENGINEERING  ·  CLOUD  ·  DEVOPS</text>
-    <text x="340" y="264" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" letter-spacing="1.5" fill="#7C9CCB">Resilient infrastructure. Practical intelligence.</text>
-
-    <!-- CONSTELLATION (fades in from the right) -->
-    <g mask="url(#fade)">
-      <g stroke="#22D3EE" stroke-opacity="0.28" stroke-width="1.2" fill="none">
-        <path d="M880 80L960 130L1040 70L1120 120L1160 200"/>
-        <path d="M960 130L990 200L900 210"/>
-        <path d="M990 200L1080 240L1160 200"/>
-      </g>
-      <g fill="#22D3EE">
-        <circle cx="880" cy="80" r="4"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/></circle>
-        <circle cx="960" cy="130" r="5"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" begin="0.6s" repeatCount="indefinite"/></circle>
-        <circle cx="1040" cy="70" r="4"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" begin="1.2s" repeatCount="indefinite"/></circle>
-        <circle cx="1120" cy="120" r="5"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" begin="1.8s" repeatCount="indefinite"/></circle>
-        <circle cx="1160" cy="200" r="4"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" begin="2.4s" repeatCount="indefinite"/></circle>
-        <circle cx="990" cy="200" r="5"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" begin="0.9s" repeatCount="indefinite"/></circle>
-        <circle cx="900" cy="210" r="3.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" begin="1.5s" repeatCount="indefinite"/></circle>
-        <circle cx="1080" cy="240" r="4"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" begin="2.1s" repeatCount="indefinite"/></circle>
-      </g>
-      <circle r="3.5" fill="#FFFFFF" filter="url(#glow)">
-        <animateMotion dur="5s" repeatCount="indefinite" path="M880 80L960 130L990 200L1080 240L1160 200"/>
-      </circle>
-    </g>
-
-    <!-- slow light sweep -->
-    <g transform="skewX(-20)">
-      <rect y="0" width="240" height="300" fill="url(#shine)">
-        <animateTransform attributeName="transform" type="translate" from="-300 0" to="1700 0" dur="9s" repeatCount="indefinite"/>
-      </rect>
+    <!-- ROTATING TAGLINE -->
+    <g font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" letter-spacing="1" fill="#9CB8E6" text-anchor="middle">
+      <text x="600" y="218" opacity="0">Building resilient cloud platforms
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.22;0.28;1" dur="16s" begin="0s" repeatCount="indefinite"/></text>
+      <text x="600" y="218" opacity="0">Automating infrastructure with IaC
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.22;0.28;1" dur="16s" begin="4s" repeatCount="indefinite"/></text>
+      <text x="600" y="218" opacity="0">Zero-trust security &amp; high availability
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.22;0.28;1" dur="16s" begin="8s" repeatCount="indefinite"/></text>
+      <text x="600" y="218" opacity="0">Applied AI / MLOps
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.22;0.28;1" dur="16s" begin="12s" repeatCount="indefinite"/></text>
     </g>
   </g>
 
-  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.25" fill="none" stroke="#22D3EE" stroke-opacity="0.28"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.25" fill="none" stroke="#22D3EE" stroke-opacity="0.25"/>
 </svg>
