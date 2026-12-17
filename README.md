@@ -3,11 +3,6 @@
 
 <img src="assets/banner.svg" alt="Banner: Nour El Houda Ben Slimène, Data Engineering, Cloud, DevOps" width="100%">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=600&lines=Building+resilient+cloud+platforms;Automating+infrastructure+with+IaC;Zero-trust+security+%26+high+availability;Applied+AI+%2F+MLOps">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=600&lines=Building+resilient+cloud+platforms;Automating+infrastructure+with+IaC;Zero-trust+security+%26+high+availability;Applied+AI+%2F+MLOps" alt="Typing animation: resilient cloud platforms, infrastructure as code, zero-trust security and high availability, applied AI and MLOps">
-</picture>
-
 **Data Engineering student · Strong interest in Cloud & DevOps · Tunisia 🇹🇳**
 
 [![About](https://img.shields.io/badge/👤%20About-1E3A8A?style=for-the-badge)](#about) [![Projects](https://img.shields.io/badge/Projects-1E3A8A?style=for-the-badge)](#projects) [![Stack](https://img.shields.io/badge/🧰%20Stack-1E3A8A?style=for-the-badge)](#stack) [![Activity](https://img.shields.io/badge/📊%20Activity-1E3A8A?style=for-the-badge)](#activity) [![Contact](https://img.shields.io/badge/✉️%20Contact-1E3A8A?style=for-the-badge)](#contact)
@@ -23,8 +18,8 @@
 name:     Nour El Houda Ben Slimène
 studying: Data Engineering · Faculty of Sciences of Sfax
 location: Tunisia 🇹🇳
-focus:    [Cloud & IaC, Networking & HA, DevOps, Security, MLOps]
-open_to:  [Cloud internship, DevOps internship, AI internship]
+focus:    [Cloud & IaC, Networking & HA, DevOps, Observability, Security, MLOps]
+open_to:  [Internships in Cloud, DevOps, Data & AI]
 ```
 
 <a id="projects"></a>
@@ -112,6 +107,47 @@ flowchart LR
 <table>
 <tr>
 <td width="42%" valign="top">
+<a href="https://github.com/ben-slimene-nour-el-houda/sentinel-observability">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ben-slimene-nour-el-houda&repo=sentinel-observability&bg_color=0B1020&title_color=58A6FF&text_color=E6EDF3&icon_color=22D3EE&border_color=1E3A8A">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ben-slimene-nour-el-houda&repo=sentinel-observability&bg_color=F6F8FA&title_color=0969DA&text_color=24292F&icon_color=2563EB&border_color=BFDBFE" alt="Sentinel Observability repository card" width="100%">
+</picture>
+</a>
+</td>
+<td valign="top">
+<h3>📡 Sentinel Observability</h3>
+<b>NoSQL observability for microservices</b>: detects an incident, explains it with evidence from four databases, and fixes it with one approval. Academic team project built around the OpenTelemetry Demo.<br><br>
+🗄️ Polyglot persistence: Redis, MongoDB, Neo4j, Elasticsearch<br>
+📨 Kafka pipeline for metrics, traces, and logs<br>
+🔎 Z-score detection + LLM root-cause report<br>
+✅ Human-approved rollback with full audit trail<br><br>
+<img src="https://img.shields.io/badge/OpenTelemetry-F5A800?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry"> <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"> <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j"> <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"><br>
+<a href="https://github.com/ben-slimene-nour-el-houda/sentinel-observability"><img src="https://img.shields.io/badge/View%20repository%20→-2563EB?style=for-the-badge" alt="View the Sentinel Observability repository"></a>
+</td>
+</tr>
+</table>
+
+<details>
+<summary>🔍 <b>Architecture</b></summary>
+
+```mermaid
+flowchart LR
+    Shop[OpenTelemetry Demo<br>~15 microservices] --> Kafka[Apache Kafka]
+    Kafka --> Redis[(Redis<br>live KPIs)]
+    Kafka --> Mongo[(MongoDB<br>history, incidents)]
+    Kafka --> Neo[(Neo4j<br>service graph)]
+    Kafka --> ES[(Elasticsearch<br>logs)]
+    Redis --> Detect[Z-score detector]
+    Detect --> Analyze[LLM analyzer<br>evidence from 4 DBs]
+    Analyze --> Approve{Operator approval}
+    Approve --> Fix[Feature-flag rollback]
+```
+
+</details>
+
+<table>
+<tr>
+<td width="42%" valign="top">
 <a href="https://github.com/ben-slimene-nour-el-houda/brain-tumor-mlops">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ben-slimene-nour-el-houda&repo=brain-tumor-mlops&bg_color=0B1020&title_color=58A6FF&text_color=E6EDF3&icon_color=22D3EE&border_color=1E3A8A">
@@ -125,7 +161,7 @@ flowchart LR
 🔬 Comparative CNN architecture study<br>
 📈 Experiment tracking and model lifecycle<br>
 🎛️ Hyperparameter tuning with Optuna<br>
-🚀 FastAPI + Gradio deployment<br><br>
+ FastAPI + Gradio deployment<br><br>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow"> <img src="https://img.shields.io/badge/DVC-945DD6?style=flat-square&logo=dvc&logoColor=white" alt="DVC"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"><br>
 <a href="https://github.com/ben-slimene-nour-el-houda/brain-tumor-mlops"><img src="https://img.shields.io/badge/View%20repository%20→-2563EB?style=for-the-badge" alt="View the Brain Tumour MLOps repository"></a>
 </td>
@@ -144,25 +180,6 @@ flowchart LR
 ```
 
 </details>
-
-<table>
-<tr>
-<td width="42%" valign="top">
-<a href="https://github.com/ben-slimene-nour-el-houda/felcloud-ai-support-agent">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ben-slimene-nour-el-houda&repo=felcloud-ai-support-agent&bg_color=0B1020&title_color=58A6FF&text_color=E6EDF3&icon_color=22D3EE&border_color=1E3A8A">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ben-slimene-nour-el-houda&repo=felcloud-ai-support-agent&bg_color=F6F8FA&title_color=0969DA&text_color=24292F&icon_color=2563EB&border_color=BFDBFE" alt="Felcloud AI Support Agent repository card" width="100%">
-</picture>
-</a>
-</td>
-<td valign="top">
-<h3>🤖 Felcloud AI Support Agent</h3>
-<b>Python-based AI support agent</b> designed for the Felcloud ecosystem.<br><br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"><br>
-<a href="https://github.com/ben-slimene-nour-el-houda/felcloud-ai-support-agent"><img src="https://img.shields.io/badge/View%20repository%20→-2563EB?style=for-the-badge" alt="View the Felcloud AI Support Agent repository"></a>
-</td>
-</tr>
-</table>
 
 <div align="right"><sub><a href="#top">⬆ Back to top</a></sub></div>
 
@@ -191,6 +208,12 @@ flowchart LR
 </td>
 </tr>
 <tr>
+<td valign="middle"><b>📡 Observability & Streaming</b><br><sub>Telemetry, events, load tests</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/-OpenTelemetry-1E3A8A?style=flat-square&logo=opentelemetry&logoColor=22D3EE" alt="OpenTelemetry"> <img src="https://img.shields.io/badge/-Apache%20Kafka-1E3A8A?style=flat-square&logo=apachekafka&logoColor=22D3EE" alt="Apache Kafka"> <img src="https://img.shields.io/badge/-Grafana%20k6-1E3A8A?style=flat-square&logo=k6&logoColor=22D3EE" alt="Grafana k6">
+</td>
+</tr>
+<tr>
 <td valign="middle"><b>🔐 Security</b><br><sub>Zero-trust identity</sub></td>
 <td valign="middle">
 <img src="https://img.shields.io/badge/-Mutual%20TLS-1E3A8A?style=flat-square" alt="Mutual TLS"> <img src="https://img.shields.io/badge/-SPIFFE-1E3A8A?style=flat-square" alt="SPIFFE"> <img src="https://img.shields.io/badge/-Zero%20Trust-1E3A8A?style=flat-square" alt="Zero Trust">
@@ -211,13 +234,13 @@ flowchart LR
 <tr>
 <td valign="middle"><b>🧩 Apps & APIs</b><br><sub>Dashboards, services</sub></td>
 <td valign="middle">
-<img src="https://img.shields.io/badge/-React-1E3A8A?style=flat-square&logo=react&logoColor=22D3EE" alt="React"> <img src="https://img.shields.io/badge/-FastAPI-1E3A8A?style=flat-square&logo=fastapi&logoColor=22D3EE" alt="FastAPI"> <img src="https://img.shields.io/badge/-REST%20APIs-1E3A8A?style=flat-square" alt="REST APIs">
+<img src="https://img.shields.io/badge/-React-1E3A8A?style=flat-square&logo=react&logoColor=22D3EE" alt="React"> <img src="https://img.shields.io/badge/-FastAPI-1E3A8A?style=flat-square&logo=fastapi&logoColor=22D3EE" alt="FastAPI"> <img src="https://img.shields.io/badge/-Streamlit-1E3A8A?style=flat-square&logo=streamlit&logoColor=22D3EE" alt="Streamlit"> <img src="https://img.shields.io/badge/-REST%20APIs-1E3A8A?style=flat-square" alt="REST APIs">
 </td>
 </tr>
 <tr>
-<td valign="middle"><b>🗄️ Data</b><br><sub>Relational, cache, streaming</sub></td>
+<td valign="middle"><b>🗄️ Data</b><br><sub>Relational, document, graph, search</sub></td>
 <td valign="middle">
-<img src="https://img.shields.io/badge/-PostgreSQL-1E3A8A?style=flat-square&logo=postgresql&logoColor=22D3EE" alt="PostgreSQL"> <img src="https://img.shields.io/badge/-SQLite-1E3A8A?style=flat-square&logo=sqlite&logoColor=22D3EE" alt="SQLite"> <img src="https://img.shields.io/badge/-Redis-1E3A8A?style=flat-square&logo=redis&logoColor=22D3EE" alt="Redis"> <img src="https://img.shields.io/badge/-Kafka-1E3A8A?style=flat-square&logo=apachekafka&logoColor=22D3EE" alt="Kafka">
+<img src="https://img.shields.io/badge/-PostgreSQL-1E3A8A?style=flat-square&logo=postgresql&logoColor=22D3EE" alt="PostgreSQL"> <img src="https://img.shields.io/badge/-SQLite-1E3A8A?style=flat-square&logo=sqlite&logoColor=22D3EE" alt="SQLite"> <img src="https://img.shields.io/badge/-Redis-1E3A8A?style=flat-square&logo=redis&logoColor=22D3EE" alt="Redis"> <img src="https://img.shields.io/badge/-MongoDB-1E3A8A?style=flat-square&logo=mongodb&logoColor=22D3EE" alt="MongoDB"> <img src="https://img.shields.io/badge/-Neo4j-1E3A8A?style=flat-square&logo=neo4j&logoColor=22D3EE" alt="Neo4j"> <img src="https://img.shields.io/badge/-Elasticsearch-1E3A8A?style=flat-square&logo=elasticsearch&logoColor=22D3EE" alt="Elasticsearch">
 </td>
 </tr>
 </table>
