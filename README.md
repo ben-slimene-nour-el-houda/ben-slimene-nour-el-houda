@@ -3,6 +3,11 @@
 
 <img src="assets/banner.svg" alt="Banner: Nour El Houda Ben Slimène, Data Engineering, Cloud, DevOps" width="100%">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=600&lines=Building+resilient+cloud+platforms;Automating+infrastructure+with+IaC;Zero-trust+security+%26+high+availability;Applied+AI+%2F+MLOps">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=600&lines=Building+resilient+cloud+platforms;Automating+infrastructure+with+IaC;Zero-trust+security+%26+high+availability;Applied+AI+%2F+MLOps" alt="Typing animation: resilient cloud platforms, infrastructure as code, zero-trust security and high availability, applied AI and MLOps">
+</picture>
+
 **Data Engineering student · Strong interest in Cloud & DevOps · Tunisia 🇹🇳**
 
 [![About](https://img.shields.io/badge/👤%20About-1E3A8A?style=for-the-badge)](#about) [![Projects](https://img.shields.io/badge/Projects-1E3A8A?style=for-the-badge)](#projects) [![Stack](https://img.shields.io/badge/🧰%20Stack-1E3A8A?style=for-the-badge)](#stack) [![Activity](https://img.shields.io/badge/📊%20Activity-1E3A8A?style=for-the-badge)](#activity) [![Contact](https://img.shields.io/badge/✉️%20Contact-1E3A8A?style=for-the-badge)](#contact)
