@@ -12,8 +12,6 @@
 
 [![About](https://img.shields.io/badge/👤%20About-1E3A8A?style=for-the-badge)](#about) [![Projects](https://img.shields.io/badge/Projects-1E3A8A?style=for-the-badge)](#projects) [![Stack](https://img.shields.io/badge/🧰%20Stack-1E3A8A?style=for-the-badge)](#stack) [![Activity](https://img.shields.io/badge/📊%20Activity-1E3A8A?style=for-the-badge)](#activity) [![Contact](https://img.shields.io/badge/✉️%20Contact-1E3A8A?style=for-the-badge)](#contact)
 
-![Profile views](https://komarev.com/ghpvc/?username=ben-slimene-nour-el-houda&label=Profile%20views&color=2563EB&style=flat-square)
-
 </div>
 
 <a id="about"></a>
